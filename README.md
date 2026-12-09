@@ -1,14 +1,14 @@
 # DevOps Coursework — PT300-3F
 
-This repository contains the DevOps coursework project structure and a starter Python CI workflow.
+This repository contains the project documentation structure and a starter Python CI workflow for the DevOps coursework.
 
-## Project deliverables
+## Coursework deliverables
 
-The prepared coursework package includes two PDF deliverables:
-- Take-Home Activity 1 — Shop Quick DevOps Lifecycle Architecture Case Analysis
-- Take-Home Activity 2 — Python CI/CD Pipeline Blueprint and Release Strategy Design
+The two original PDF deliverables are:
+1. **Take-Home Activity 1** — DevOps Lifecycle Architecture Case Analysis (Shop Quick)
+2. **Take-Home Activity 2** — CI/CD Pipeline Blueprint and Release Strategy Design
 
-The original PDFs are included in the downloadable project ZIP prepared alongside this repository. Add them to the `docs/` folder if they are not yet present in this GitHub repository.
+The repository currently contains the project setup files and workflow. The original PDFs are not yet committed here; they are available in the prepared ZIP package shared in the ChatGPT conversation and should be added to `docs/`.
 
 ## Repository structure
 
@@ -18,7 +18,7 @@ The original PDFs are included in the downloadable project ZIP prepared alongsid
 │   └── workflows/
 │       └── python-ci.yml
 ├── docs/
-│   └── (coursework PDF deliverables)
+│   └── README.md
 ├── .gitignore
 ├── README.md
 └── requirements-dev.txt
@@ -31,7 +31,7 @@ The GitHub Actions workflow is a starter template for a Python application. It u
 - Bandit static security analysis
 - Pytest with an 85% coverage threshold
 
-The checks are skipped when no Python source files are present. Add the application code, tests, and dependencies before treating this as a production pipeline.
+Checks are skipped when no Python source files are present. Add the application code, tests, and dependencies before treating this as a production pipeline.
 
 ## Local setup
 
@@ -47,7 +47,7 @@ pip install -r requirements-dev.txt
 
 ## Suggested next steps
 
-1. Add the two PDF deliverables under `docs/`.
+1. Add both coursework PDFs under `docs/`.
 2. Add Python application source code and tests.
 3. Add application dependencies in `requirements.txt`.
 4. Configure branch protection to require successful CI checks.
